@@ -1,0 +1,160 @@
+/* Reset bàsic */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #7b2d00; 
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Contenidor principal */
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+
+/* Caixa del login */
+.login-box {
+  background: #fff8f0;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 8px 32px rgba(123,45,0,0.4);
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #c0392b;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #a04000;
+  font-size: 0.9rem;
+  margin-bottom: 28px;
+}
+
+/* Camps del formulari */
+.input-group {
+  margin-bottom: 18px;
+  position: relative;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #7b2d00;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #e59866;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+  background: #fff8f0;
+}
+
+input:focus {
+  outline: none;
+  border-color: #c0392b;
+}
+
+/* Botó mostrar/amagar contrasenya */
+.toggle-pass {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  background: none;
+  border: none;
+  color: #c0392b;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+/* Botó d'enviar */
+button[type="submit"] {
+  width: 100%;
+  padding: 13px;
+  background: #e67e22;           /* taronja */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+  background: #ca6f1e;           /* taronja fosc en hover */
+}
+
+/* Missatge d'error inline */
+.error-msg {
+  background: #ffe3e3;
+  color: #c0392b;
+  border: 1px solid #f5c6cb;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.88rem;
+  margin-bottom: 14px;
+}
+
+/* Pàgina d'error */
+.error-icon {
+  width: 70px;
+  height: 70px;
+  background: #ffe3e3;
+  color: #c0392b;
+  border-radius: 50%;
+  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+h2 {
+  text-align: center;
+  color: #7b2d00;
+  margin-bottom: 10px;
+}
+
+/* Botó tornar */
+.btn-tornar {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  background: #e67e22;           /* taronja */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 24px;
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.btn-tornar:hover {
+  background: #ca6f1e;
+}

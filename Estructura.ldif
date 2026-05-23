@@ -1,0 +1,63 @@
+# Unitat organitzativa: professors
+dn: ou=professors,dc=Liz,dc=cat
+objectClass: organizationalUnit
+ou: professors
+
+# Unitat organitzativa: alumnes
+dn: ou=alumnes,dc=Liz,dc=cat
+objectClass: organizationalUnit
+ou: alumnes
+
+# Usuari 1 - professors
+dn: uid=prof1,ou=professors,dc=Liz,dc=cat
+objectClass: inetOrgPerson
+uid: prof1
+cn: Professor Un
+sn: Un
+mail: prof1@Liz.cat
+userPassword: {SSHA}zuxQdvmfl6VIVYNjdsqA/uM4FxB7XDx9
+
+# Usuari 2 - professors
+dn: uid=prof2,ou=professors,dc=Liz,dc=cat
+objectClass: inetOrgPerson
+uid: prof2
+cn: Professor Dos
+sn: Dos
+mail: prof2@Liz.cat
+userPassword: {SSHA}zuxQdvmfl6VIVYNjdsqA/uM4FxB7XDx9
+
+# Usuari 3 - professors
+dn: uid=prof3,ou=professors,dc=Liz,dc=cat
+objectClass: inetOrgPerson
+uid: prof3
+cn: Professor Tres
+sn: Tres
+mail: prof3@Liz.cat
+userPassword: {SSHA}zuxQdvmfl6VIVYNjdsqA/uM4FxB7XDx9
+
+# Usuari 1 - alumnes
+dn: uid=alum1,ou=alumnes,dc=Liz,dc=cat
+objectClass: inetOrgPerson
+uid: alum1
+cn: Alumne Un
+sn: Un
+mail: alum1@Liz.cat
+userPassword: {SSHA}zuxQdvmfl6VIVYNjdsqA/uM4FxB7XDx9
+
+# Usuari 2 - alumnes
+dn: uid=alum2,ou=alumnes,dc=Liz,dc=cat
+objectClass: inetOrgPerson
+uid: alum2
+cn: Alumne Dos
+sn: Dos
+mail: alum2@Liz.cat
+userPassword: {SSHA}zuxQdvmfl6VIVYNjdsqA/uM4FxB7XDx9
+
+# Usuari 3 - alumnes
+dn: uid=alum3,ou=alumnes,dc=Liz,dc=cat
+objectClass: inetOrgPerson
+uid: alum3
+cn: Alumne Tres
+sn: Tres
+mail: alum3@Liz.cat
+userPassword: {SSHA}zuxQdvmfl6VIVYNjdsqA/uM4FxB7XDx9
